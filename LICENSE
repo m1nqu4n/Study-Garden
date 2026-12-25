@@ -1,106 +1,166 @@
-Personal and Internal Non-Commercial License (PINCL) 1.1
+PERSONAL AND INTERNAL NON-COMMERCIAL WEBSITE LICENSE (PINCL) 2.0
 
 Copyright (c) 2026 Minh Quân
 
 All rights reserved.
 
-1. Grant of Permission
+1. Definitions
 
-Permission is hereby granted, free of charge, to any person or organization obtaining a copy of this software and associated documentation (the "Software"), to use, copy, modify, adapt, and redistribute the Software, subject to the terms and conditions of this License.
+For the purposes of this License:
 
-2. Permitted Uses
+"Software" means the entire website project, including frontend, backend, database-related code, APIs, configuration files, scripts, documentation, and other materials distributed by the copyright holder.
+"Original Author" means the individual or organization that owns the copyright to the original Software.
+"Modified Version" means any version of the Software that has been changed, customized, adapted, or developed from the original Software.
+"Commercial Use" means any use intended to generate revenue, profit, financial benefits, or paid services, except for the explicitly permitted internal business use described in this License.
+"Internal Use" means use within an individual, company, or organization for its own purposes, without selling or commercially providing access to the Software to external parties.
+2. Grant of Permission
+
+The Original Author grants anyone obtaining a copy of the Software a free, non-exclusive, non-transferable permission to use, copy, modify, adapt, deploy, and redistribute the Software, subject to the terms of this License.
+
+3. Permitted Uses
 
 You are permitted to:
 
-Download, copy, fork, and study the Software.
-Modify, customize, and create derivative works.
-Use the Software for personal, educational, and research purposes.
-Use the Software internally within a company or organization, free of charge.
-Allow employees and authorized personnel to access and use the Software for internal business operations.
-Share original or modified versions with others for non-commercial purposes.
-Publish modified versions without being required to disclose their source code.
-Keep your modifications private.
-3. Restrictions
+Download, clone, fork, and copy the entire Software.
+Modify, customize, redesign, and develop new features.
+Create derivative websites and applications based on the Software.
+Use the Software for personal, educational, experimental, and research purposes.
+Deploy and host the Software on local machines, private servers, or public servers.
+Make your website publicly accessible on the Internet free of charge.
+Use the Software internally within a company or organization, including for internal business operations.
+Allow employees and authorized personnel to access and use the Software internally.
+Keep your modified source code private.
+Distribute original or modified versions free of charge, provided that the attribution requirements are respected.
+4. Non-Commercial Restrictions
 
 You are NOT permitted to:
 
-Sell the Software or any modified or derivative version.
-Sell copies, licenses, or access to the Software.
-Offer the Software as a paid SaaS, subscription, or hosted service to third parties.
-Monetize access to the Software through advertisements, paid features, or other revenue-generating mechanisms.
-Use the Software to provide paid software services to third parties.
-Redistribute the Software as part of a commercial product or service.
-Charge other people or organizations for the right to use the Software.
+Sell the original Software or any modified version.
+Sell, rent, lease, or commercially license the source code.
+Sell website templates, themes, or derivative products based on the Software.
+Offer the Software as a paid SaaS, subscription-based service, or hosted platform.
+Charge users for accessing or using a website powered by the Software.
+Generate revenue through advertisements, paid memberships, premium features, or other monetization mechanisms associated with the Software.
+Use the Software to provide paid website development, hosting, or software services to third parties.
+Include the Software in a commercial product or service offered for sale.
+Use the Software or derivative versions to create a competing commercial service.
 
-Internal use by a company or organization is explicitly permitted, provided that no separate commercial access, license, or service is sold to third parties.
+Any commercial use requires prior written authorization from the Original Author.
 
-Any use outside the permissions granted by this License requires prior written permission from the copyright holder.
+5. Public Hosting and Internal Business Use
 
-4. Attribution Requirements
+Public hosting of the Software is explicitly permitted, provided that:
 
-When copying, redistributing, or publishing the Software or any modified version, you must:
+Access to the website is provided free of charge.
+No advertisements or paid features are used to generate revenue from the Software.
+No paid subscriptions, memberships, or access fees are imposed.
+The website is not operated as a commercial service for third parties.
+
+Companies and organizations are permitted to deploy and use the Software for their own internal business operations without paying a license fee.
+
+For example, a company may use the Software for internal dashboards, employee management, internal tools, project management, or other internal purposes.
+
+Such internal use does not constitute prohibited Commercial Use under this License, provided that the Software is not sold or commercially offered to external parties.
+
+6. Attribution Requirements
+
+Whenever you redistribute, publish, or share the Software or any Modified Version, you MUST:
 
 Retain the original copyright notice.
-Give appropriate credit to the original author.
-Include a link to the original repository.
-Clearly indicate whether modifications have been made.
+Give appropriate credit to the Original Author.
+Include a link to the original GitHub repository.
+Clearly indicate whether the Software has been modified.
+Retain this License or include an accessible copy of it.
 
-You must not claim that the original Software was created by you.
+You are not required to display attribution publicly on the website interface itself if the original copyright notice and license are retained in the distributed source code.
 
-5. No Obligation to Disclose Modifications
+You must not claim that the original Software was created entirely by you.
 
-You are not required to:
+7. Modification and Source Code Disclosure
 
-Publish your modified source code.
-Share modifications with the original author.
-Submit improvements to the original repository.
+You are free to modify, customize, and develop the Software without requesting permission from the Original Author.
 
-Modified versions may remain private, provided that all other terms of this License are respected.
+You are NOT required to:
 
-6. No Warranty
+Publish your modifications.
+Disclose your modified source code.
+Share your changes with the Original Author.
+Submit modifications to the original GitHub repository.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+You may keep your Modified Version private, provided that all other terms of this License are respected.
 
-IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+8. Third-Party Components
 
-7. Termination
+This License only applies to components owned by the Original Author.
 
-Any violation of this License automatically terminates the permissions granted under this License, subject to applicable law.
+Third-party libraries, frameworks, packages, fonts, images, icons, APIs, and other external resources remain subject to their respective licenses and terms of use.
 
-Upon termination, you must cease all use and distribution of the Software unless permission is subsequently restored by the copyright holder.
+Nothing in this License overrides or replaces the rights and obligations established by third-party licenses.
 
-8. Ownership
+9. Ownership and Intellectual Property
 
-The original Software remains the intellectual property of its original copyright holder.
+The Original Author retains all copyright and intellectual property rights to the original Software.
 
-This License does not transfer ownership or copyright to any recipient.
+This License does not transfer ownership of the Software to any recipient.
 
-9. Additional Permissions
+Modifications created by other contributors may be subject to their respective copyright ownership, while the original components remain protected by the Original Author's copyright.
 
-The copyright holder may grant additional permissions or commercial licenses to individuals or organizations upon request.
+10. Termination
 
-For commercial licensing inquiries, contact:
+Any violation of this License automatically terminates the permissions granted to the violating party, subject to applicable law.
+
+Upon termination, the violating party must cease the activities that are no longer authorized under this License.
+
+Permissions may be restored through written authorization from the Original Author.
+
+11. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE ORIGINAL AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+12. Additional Permissions and Commercial Licensing
+
+The Original Author reserves the right to grant additional permissions or separate commercial licenses to individuals or organizations.
+
+Anyone interested in commercial use may contact the Original Author to request written authorization.
+
+Contact:
 
 phiminhquan2010@gmail.com
 
-10. Acceptance
+13. Acceptance
 
-By using, copying, modifying, or distributing the Software, you acknowledge that you have read, understood, and agreed to the terms of this License.
+By downloading, copying, using, modifying, deploying, or redistributing the Software, you acknowledge that you have read, understood, and agreed to the terms and conditions of this License.
 
-License: Personal and Internal Non-Commercial License (PINCL) 1.1
+LICENSE SUMMARY
+
+License: Personal and Internal Non-Commercial Website License (PINCL) 2.0
 
 Personal Use: PERMITTED
 
 Internal Company Use: PERMITTED
 
-Modification: PERMITTED
+Public Website Hosting: PERMITTED (FREE ONLY)
+
+Frontend Modification: PERMITTED
+
+Backend Modification: PERMITTED
+
+Database Modification: PERMITTED
 
 Redistribution: PERMITTED WITH ATTRIBUTION
 
-Commercial Sale: PROHIBITED
+Private Modifications: PERMITTED
+
+Commercial Use: PROHIBITED
+
+Selling Source Code: PROHIBITED
 
 Paid SaaS: PROHIBITED
 
-Source Disclosure: NOT REQUIRED
+Advertising Monetization: PROHIBITED
+
+Source Code Disclosure: NOT REQUIRED
 
 Attribution: REQUIRED
